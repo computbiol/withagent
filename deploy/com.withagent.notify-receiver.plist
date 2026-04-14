@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.withagent.notify-receiver</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>__PYTHON__</string>
+      <string>__REPO_ROOT__/clients/macos_receiver.py</string>
+      <string>--ws-url</string>
+      <string>__WS_URL__</string>
+      <string>--client-id</string>
+      <string>__CLIENT_ID__</string>
+      <string>--server-name</string>
+      <string>__SERVER_NAME__</string>
+      <string>--subscribe-token</string>
+      <string>__SUBSCRIBE_TOKEN__</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>__REPO_ROOT__</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/withagent-notify.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/withagent-notify.err.log</string>
+  </dict>
+</plist>
