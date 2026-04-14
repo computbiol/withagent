@@ -1,6 +1,6 @@
 # WithAgent
 
-WithAgent lets you return to your running cli coding agents instantly, from anywhere, at the exact moment they need you.
+WithAgent lets you jump back from your Mac desktop to CLI coding agents running in tmux on remote Linux or macOS machines.
 
 ## Overview
 
@@ -10,6 +10,13 @@ WithAgent Central Notify is a minimal centralized notification relay:
 - the service persists messages in SQLite
 - macOS receivers replay missed messages and subscribe over WebSocket
 - desktop notifications are rendered locally with `terminal-notifier`
+
+Typical use case:
+
+- CLI coding agents run in tmux on remote Linux or macOS hosts
+- those agents publish lightweight notifications to this service
+- your Mac receives desktop notifications in real time
+- clicking a notification can jump straight back into the matching remote tmux target
 
 The service itself does not impose a business schema on message bodies. It stores and forwards raw JSON, then wraps each message with the smallest possible transport envelope on output:
 
